@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1244" viewBox="0 0 1120 1244">
+<rect width="100%" height="100%" fill="#f7f5ef"/>
+<text x="70" y="58" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:30px;font-weight:600" fill="#1d2421">ONE-SHEET ring box: flat dieline</text>
+<text x="70" y="92" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:17px" fill="#8a958f">Concept A. Inside 62 x 62 x 36 mm. Board 0.5 mm uncoated recycled (intended). Concept drawing, not for production.</text>
+<path d="M292.00,723.50 L184.00,723.50 L79.00,723.50 L79.00,693.50 L70.00,693.50 L70.00,657.50 L79.00,657.50 L79.00,603.50 L70.00,603.50 L70.00,567.50 L79.00,567.50 L79.00,537.50 L184.00,537.50 L292.00,537.50 L292.00,534.50 L196.00,525.50 L196.00,441.50 L292.00,432.50 L292.00,429.50 L288.25,429.50 L288.25,245.00 L296.50,245.00 L296.50,215.00 L296.73,212.40 L297.40,209.87 L298.51,207.50 L300.01,205.36 L301.86,203.51 L304.00,202.01 L306.37,200.90 L308.90,200.23 L311.50,200.00 L458.50,200.00 L461.10,200.23 L463.63,200.90 L466.00,202.01 L468.14,203.51 L469.99,205.36 L471.49,207.50 L472.60,209.87 L473.27,212.40 L473.50,215.00 L473.50,245.00 L481.75,245.00 L481.75,429.50 L478.00,429.50 L478.00,432.50 L574.00,441.50 L574.00,525.50 L478.00,534.50 L478.00,537.50 L586.00,537.50 L691.00,537.50 L691.00,567.50 L700.00,567.50 L700.00,603.50 L691.00,603.50 L691.00,657.50 L700.00,657.50 L700.00,693.50 L691.00,693.50 L691.00,723.50 L586.00,723.50 L478.00,723.50 L478.00,726.50 L574.00,735.50 L574.00,819.50 L478.00,828.50 L478.00,831.50 L473.50,831.50 L473.50,938.00 L473.50,980.00 L473.50,1046.00 L473.50,1112.00 L473.50,1154.00 L296.50,1154.00 L296.50,1112.00 L296.50,1046.00 L296.50,980.00 L296.50,938.00 L296.50,831.50 L292.00,831.50 L292.00,828.50 L196.00,819.50 L196.00,735.50 L292.00,726.50 L292.00,723.50 Z" fill="#ece5d6" stroke="none"/>
+<text x="385.0" y="635.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">BASE</text>
+<text x="385.0" y="782.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">FRONT</text>
+<text x="385.0" y="488.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">BACK</text>
+<text x="385.0" y="341.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">LID</text>
+<text x="385.0" y="226.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">TUCK</text>
+<text x="238.0" y="635.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">SIDE</text>
+<text x="532.0" y="635.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">SIDE</text>
+<text x="131.5" y="635.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">INNER</text>
+<text x="638.5" y="635.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">INNER</text>
+<text x="385.0" y="889.8" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">INSERT LINING</text>
+<text x="385.0" y="964.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">BASE RUN</text>
+<text x="385.0" y="1018.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">RING RIDGE</text>
+<text x="385.0" y="1084.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">RING RIDGE</text>
+<text x="385.0" y="1138.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;letter-spacing:1.5px" fill="#8a958f">END</text>
+<line x1="292.00" y1="723.50" x2="478.00" y2="723.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="292.00" y1="537.50" x2="478.00" y2="537.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="292.00" y1="723.50" x2="292.00" y2="537.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="478.00" y1="723.50" x2="478.00" y2="537.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="292.00" y1="831.50" x2="292.00" y2="723.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="478.00" y1="831.50" x2="478.00" y2="723.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="292.00" y1="537.50" x2="292.00" y2="429.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="478.00" y1="537.50" x2="478.00" y2="429.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="184.00" y1="723.50" x2="184.00" y2="537.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="586.00" y1="723.50" x2="586.00" y2="537.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="292.00" y1="429.50" x2="478.00" y2="429.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="245.00" x2="473.50" y2="245.00" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="831.50" x2="473.50" y2="831.50" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="938.00" x2="473.50" y2="938.00" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="980.00" x2="473.50" y2="980.00" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="1046.00" x2="473.50" y2="1046.00" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="296.50" y1="1112.00" x2="473.50" y2="1112.00" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M292.00,723.50 L184.00,723.50 L79.00,723.50 L79.00,693.50 L70.00,693.50 L70.00,657.50 L79.00,657.50 L79.00,603.50 L70.00,603.50 L70.00,567.50 L79.00,567.50 L79.00,537.50 L184.00,537.50 L292.00,537.50 L292.00,534.50 L196.00,525.50 L196.00,441.50 L292.00,432.50 L292.00,429.50 L288.25,429.50 L288.25,245.00 L296.50,245.00 L296.50,215.00 L296.73,212.40 L297.40,209.87 L298.51,207.50 L300.01,205.36 L301.86,203.51 L304.00,202.01 L306.37,200.90 L308.90,200.23 L311.50,200.00 L458.50,200.00 L461.10,200.23 L463.63,200.90 L466.00,202.01 L468.14,203.51 L469.99,205.36 L471.49,207.50 L472.60,209.87 L473.27,212.40 L473.50,215.00 L473.50,245.00 L481.75,245.00 L481.75,429.50 L478.00,429.50 L478.00,432.50 L574.00,441.50 L574.00,525.50 L478.00,534.50 L478.00,537.50 L586.00,537.50 L691.00,537.50 L691.00,567.50 L700.00,567.50 L700.00,603.50 L691.00,603.50 L691.00,657.50 L700.00,657.50 L700.00,693.50 L691.00,693.50 L691.00,723.50 L586.00,723.50 L478.00,723.50 L478.00,726.50 L574.00,735.50 L574.00,819.50 L478.00,828.50 L478.00,831.50 L473.50,831.50 L473.50,938.00 L473.50,980.00 L473.50,1046.00 L473.50,1112.00 L473.50,1154.00 L296.50,1154.00 L296.50,1112.00 L296.50,1046.00 L296.50,980.00 L296.50,938.00 L296.50,831.50 L292.00,831.50 L292.00,828.50 L196.00,819.50 L196.00,735.50 L292.00,726.50 L292.00,723.50 Z" fill="none" stroke="#1d2421" stroke-width="2" stroke-linejoin="round"/>
+<path d="M298.00,693.50 L298.00,657.50 L295.60,657.50 L295.60,693.50 L298.00,693.50 Z" fill="#f7f5ef" stroke="#1d2421" stroke-width="1.6"/>
+<path d="M298.00,603.50 L298.00,567.50 L295.60,567.50 L295.60,603.50 L298.00,603.50 Z" fill="#f7f5ef" stroke="#1d2421" stroke-width="1.6"/>
+<path d="M474.40,693.50 L474.40,657.50 L472.00,657.50 L472.00,693.50 L474.40,693.50 Z" fill="#f7f5ef" stroke="#1d2421" stroke-width="1.6"/>
+<path d="M474.40,603.50 L474.40,567.50 L472.00,567.50 L472.00,603.50 L474.40,603.50 Z" fill="#f7f5ef" stroke="#1d2421" stroke-width="1.6"/>
+<path d="M418.00,1043.75 L418.22,1043.76 L418.44,1043.79 L418.65,1043.85 L418.86,1043.92 L419.06,1044.02 L419.25,1044.13 L419.43,1044.26 L419.59,1044.41 L419.74,1044.57 L419.87,1044.75 L419.98,1044.94 L420.08,1045.14 L420.15,1045.35 L420.21,1045.56 L420.24,1045.78 L420.25,1046.00 L420.24,1046.22 L420.21,1046.44 L420.15,1046.65 L420.08,1046.86 L419.98,1047.06 L419.87,1047.25 L419.74,1047.43 L419.59,1047.59 L419.43,1047.74 L419.25,1047.87 L419.06,1047.98 L418.86,1048.08 L418.65,1048.15 L418.44,1048.21 L418.22,1048.24 L418.00,1048.25 L352.00,1048.25 L351.78,1048.24 L351.56,1048.21 L351.35,1048.15 L351.14,1048.08 L350.94,1047.98 L350.75,1047.87 L350.57,1047.74 L350.41,1047.59 L350.26,1047.43 L350.13,1047.25 L350.02,1047.06 L349.92,1046.86 L349.85,1046.65 L349.79,1046.44 L349.76,1046.22 L349.75,1046.00 L349.76,1045.78 L349.79,1045.56 L349.85,1045.35 L349.92,1045.14 L350.02,1044.94 L350.13,1044.75 L350.26,1044.57 L350.41,1044.41 L350.57,1044.26 L350.75,1044.13 L350.94,1044.02 L351.14,1043.92 L351.35,1043.85 L351.56,1043.79 L351.78,1043.76 L352.00,1043.75 L418.00,1043.75 Z" fill="#f7f5ef" stroke="#1d2421" stroke-width="1.6"/>
+<circle cx="238.0" cy="561.5" r="13" fill="#0f8a7a"/><text x="238.0" y="567.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:600" fill="#fff">1</text>
+<circle cx="385.0" cy="741.5" r="13" fill="#0f8a7a"/><text x="385.0" y="747.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:600" fill="#fff">2</text>
+<circle cx="131.5" cy="699.5" r="13" fill="#0f8a7a"/><text x="131.5" y="705.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:600" fill="#fff">3</text>
+<circle cx="316.0" cy="959.0" r="13" fill="#0f8a7a"/><text x="316.0" y="965.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:600" fill="#fff">4</text>
+<circle cx="385.0" cy="411.5" r="13" fill="#0f8a7a"/><text x="385.0" y="417.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:600" fill="#fff">5</text>
+<line x1="70.0" y1="1194.0" x2="700.0" y2="1194.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="70.0" y1="1187.0" x2="70.0" y2="1201.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="700.0" y1="1187.0" x2="700.0" y2="1201.0" stroke="#1d2421" stroke-width="1"/>
+<text x="385.0" y="1186.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px" fill="#1d2421">210 mm</text>
+<line x1="730.0" y1="1154.0" x2="730.0" y2="200.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="723.0" y1="1154.0" x2="737.0" y2="1154.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="723.0" y1="200.0" x2="737.0" y2="200.0" stroke="#1d2421" stroke-width="1"/>
+<text x="740.0" y="682.0" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px" fill="#1d2421">318 mm</text>
+<line x1="292.0" y1="178.0" x2="478.0" y2="178.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="292.0" y1="171.0" x2="292.0" y2="185.0" stroke="#1d2421" stroke-width="1"/>
+<line x1="478.0" y1="171.0" x2="478.0" y2="185.0" stroke="#1d2421" stroke-width="1"/>
+<text x="385.0" y="170.0" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px" fill="#1d2421">62 inside</text>
+<line x1="184.0" y1="519.5" x2="292.0" y2="519.5" stroke="#1d2421" stroke-width="1"/>
+<line x1="184.0" y1="512.5" x2="184.0" y2="526.5" stroke="#1d2421" stroke-width="1"/>
+<line x1="292.0" y1="512.5" x2="292.0" y2="526.5" stroke="#1d2421" stroke-width="1"/>
+<text x="238.0" y="511.5" text-anchor="middle" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px" fill="#1d2421">36</text>
+<line x1="810.0" y1="210" x2="860.0" y2="210" stroke="#1d2421" stroke-width="2"/><text x="872.0" y="215" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px" fill="#1d2421">cut</text>
+<line x1="810.0" y1="244" x2="860.0" y2="244" stroke="#0f8a7a" stroke-width="1.6" stroke-dasharray="7 5"/><text x="872.0" y="249" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px" fill="#1d2421">crease (fold)</text>
+<text x="810.0" y="305" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:1.2px" fill="#1d2421">FOLD ORDER</text>
+<text x="810.0" y="332" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">1  side walls up</text>
+<text x="810.0" y="359" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">2  front + back up, corner flaps in</text>
+<text x="810.0" y="386" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">3  inner side walls fold over the flaps;</text>
+<text x="810.0" y="413" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">    tabs lock into the base slots</text>
+<text x="810.0" y="440" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">4  insert folds in, ring ridge pops up</text>
+<text x="810.0" y="467" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">5  close the lid, tuck in</text>
+<text x="810.0" y="494" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743"></text>
+<text x="810.0" y="508" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:1.2px" fill="#1d2421">WHAT IS NOT IN IT</text>
+<text x="810.0" y="535" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">no glue, no magnets, no foam,</text>
+<text x="810.0" y="562" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">no velvet flocking, no plastic</text>
+<text x="810.0" y="589" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743"></text>
+<text x="810.0" y="603" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:1.2px" fill="#1d2421">NUMBERS (from this drawing)</text>
+<text x="810.0" y="630" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">sheet 210 x 318 mm, fits SRA3</text>
+<text x="810.0" y="657" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">board 324 cm² per box</text>
+<text x="810.0" y="684" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">flat 33 cm³ vs assembled 147 cm³</text>
+<text x="810.0" y="711" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">= about 77% less shipping volume</text>
+<text x="810.0" y="738" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">   (illustrative, before cartons)</text>
+<text x="810.0" y="765" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743"></text>
+<text x="810.0" y="779" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:1.2px" fill="#1d2421">For the engineering team to refine:</text>
+<text x="810.0" y="806" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">board grade, crease rule, tab fit,</text>
+<text x="810.0" y="833" style="font-family:'IBM Plex Sans',Arial,sans-serif;font-size:16px;font-weight:400;letter-spacing:0px" fill="#3d4743">lid clearance, slot tolerance.</text>
+</svg>
